@@ -1,4 +1,4 @@
-## 🚀 API Azure BD Table Log Swagger
+## ☁️ API Azure BD Table Log Swagger
 
 Este projeto foi construído utilizando as tecnologias mais recentes do ecossistema Microsoft:
 
